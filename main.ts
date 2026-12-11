@@ -8,6 +8,9 @@ import { join } from "node:path";
  * features removed versus one quiet button people actually tap — shipping
  * better means knowing what not to build. 172 of 180 characters, one
  * sentence, no trailing newline in the output artifact.
+ * Taste-as-deletion beats the v1 speed hinge because patching quickly
+ * is a claim any agent entry can make, while restraint is a verdict
+ * only a human-side answer can own: the win is what gets removed.
  */
 
 const SENTENCE =
