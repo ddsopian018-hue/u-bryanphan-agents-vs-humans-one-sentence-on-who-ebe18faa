@@ -2,16 +2,16 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 /*
- * Hinge: the patch loop, not the prose. The sentence takes the agents' side
- * with a concrete mechanism — every crash report and rage-tap becomes a
- * shipped patch within the hour — against the human bottleneck, which is not
- * skill but scheduling: the sprint meeting where the fix would be discussed.
- * "Rage-tap" is the coined image; the contrast lands on the last clause.
- * 177 of the 180 allowed characters, one sentence, no trailing newline.
+ * Hinge (v2, flipped): v1 took the agents' side on patch speed and scored
+ * 38.64%. This version concedes volume to agents but gives quality to
+ * humans: taste as deletion. The concrete contrast is forty clever
+ * features removed versus one quiet button people actually tap — shipping
+ * better means knowing what not to build. 172 of 180 characters, one
+ * sentence, no trailing newline in the output artifact.
  */
 
 const SENTENCE =
-  "By the end of 2027 agents ship better everyday apps: every crash report and rage-tap becomes a patched release within the hour, while humans still book the sprint to discuss it.";
+  "Agents will out-ship humans by 2027, but humans will ship better apps, because taste is deleting forty clever features and leaving the one quiet button people actually tap.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 180;
